@@ -1,10 +1,46 @@
-import React from 'react'
+import React from "react";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-const App = () => {
+
+
+
+import ProductCreate from "./pages/ProductCreate";
+
+
+import Sidebar from "./Components/Sidebar";
+
+function App() {
   return (
-    <div className='bg-amber-400'>App
-    </div>
-  )
+    <BrowserRouter>
+
+
+      <Sidebar />
+
+
+      <main className="ml-64 min-h-screen bg-slate-100">
+
+        <Routes>
+
+{/* 
+          <Route
+            path="/" element={<Admin />}
+          /> */}
+          <Route
+          path="/productsCreate"
+            element={<ProductCreate />}
+          />
+
+           
+          
+
+
+
+        </Routes>
+
+      </main>
+
+    </BrowserRouter>
+  );
 }
 
-export default App
+export default App;
