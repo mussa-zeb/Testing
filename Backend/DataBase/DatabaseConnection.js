@@ -1,6 +1,6 @@
 import mongoose from "mongoose"
 
-async function Connection() {
+async function DatabaseConnection() {
 
 
   try {
@@ -13,4 +13,4 @@ async function Connection() {
 
 }
 
-export default Connection
+export default DatabaseConnection
